@@ -1,0 +1,120 @@
+<html>
+    <head>
+        <link rel="styleSheet" href="style.css">
+        <link href="https://fonts.googleapis.com/css2?family=Magra:wght@400;700&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Jacques+Francois&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <script src="script.js"></script>
+        <header class="navbar">
+            <img src="images/Home.png">
+            <input class="search" placeholder="Look up an item">
+            <nav>
+                <a href="https://www.amazon.com/">FAQ</a> 
+                <a href="https://www.amazon.com/">Settings</a>
+            </nav>
+        </header>
+        <main class="layout">
+            <section class="shelf">
+                <div class="shelf-buttons">
+                    <span><img onclick="addFood(event)" src="images/add.png"></span>
+                    <span><h2>Shelf:</h2></span>
+                    <span class="right"><img onclick="editFood(event)" src="images/edit.png"></span>
+                    <span><img onclick="deleteFood(event)" src="images/delete.png"></span>
+                </div>
+                <p id="addIcon"></p>
+                <div class="food-box">
+                    <img src="images/grape.png">
+                    <div class="food-text">
+                        <p>
+                            <div class="top-row">
+                                <strong>Expiration Date: X/X/2025</strong>
+                                <span class="right-edit"></span> <!-- #5 = idx 4-->
+                            </div>
+                            <br>Sugar: 10g<br>
+                            Protein: 1g<br>
+                            Calcium: 200mg<br>
+                            Vitamin D: 2mg<br>
+                            Iron: 4mg<br>
+                        </p>
+                    </div>
+                </div>
+                <div class="food-box">
+                    <img src="images/orange.png">
+                    <div class="food-text">
+                        <p>
+                            <div class="top-row">
+                                <strong>Expiration Date: X/X/2025</strong>
+                                <span class="right-edit"></span>
+                            </div>
+                            <br>Sugar: 10g<br>
+                            Protein: 1g<br>
+                            Calcium: 200mg<br>
+                            Vitamin D: 2mg<br>
+                            Iron: 4mg<br>
+                        </p>
+                    </div>
+                </div>
+                <div class="food-box">
+                    <img src="images/banana.png">
+                    <div class="food-text">
+                        <p>
+                            <div class="top-row">
+                                <strong>Expiration Date: X/X/2025</strong>
+                                <span class="right-edit"></span> <!-- #5 = idx 4-->
+                            </div>
+                            <br>Sugar: 10g<br>
+                            Protein: 1g<br>
+                            Calcium: 200mg<br>
+                            Vitamin D: 2mg<br>
+                            Iron: 4mg<br>
+                        </p>
+                    </div>
+                </div>
+                <div class="food-box">
+                    <img src="images/apple.png">
+                    <div class="food-text">
+                        <p>
+                            <div class="top-row">
+                                <strong>Expiration Date: X/X/2025</strong>
+                                <span class="right-edit"></span> <!-- #5 = idx 4-->
+                            </div>
+                            <br>Sugar: 10g<br>
+                            Protein: 1g<br>
+                            Calcium: 200mg<br>
+                            Vitamin D: 2mg<br>
+                            Iron: 4mg<br>
+                        </p>
+                    </div>
+                </div>
+            </section>
+    
+            <section class="reminders">
+                <h2>Reminders:</h2>
+                <div class="Urgent">
+                    <img class="caution" src="images/caution.png">
+                    <p class="UFont">Urgent:</p>
+                    <ul>
+                        <li>X expired</li>
+                        <li>X expired</li>
+                        <li>X expired</li>
+                        <li>X expired</li>
+                    </ul>
+                </div>
+
+                <div class="dividerHor"></div>
+    
+                <div class="Upcoming">
+                    <p class="UFont">Upcoming:</p>
+                    <ul>
+                        <li>X will expire on <strong>X/2025</strong></li>
+                        <li>X will expire on <strong>X/2025</strong></li>
+                        <li>X will expire on <strong>X/2025</strong></li>
+                        <li>X will expire on <strong>X/2025</strong></li>
+                    </ul>
+                </div>
+            </section>
+        </main>
+        
+    </body>
+</html>
